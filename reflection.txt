@@ -1,0 +1,3 @@
+Reflection
+
+Among the three database systems, Redis felt the easiest for storing the student record because it only required assigning values to keys without creating a schema or table. PostgreSQL required defining the table structure before inserting data, making it ideal for structured and relational data. MongoDB allowed me to insert a document without defining a schema in advance, making it flexible for storing semi-structured data with varying fields.
